@@ -52,5 +52,6 @@ jobs:
         env:
           YT_RUNNER_URL: ${{ secrets.YT_RUNNER_URL }}
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          FORUM_MAX_WORDS: 16
         run: bun run scripts/forum-runner.ts
         working-directory: private-repo
